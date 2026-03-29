@@ -1,0 +1,6 @@
+@DoAn_AmNhac_HostAddress = http://localhost:5127
+
+GET {{DoAn_AmNhac_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
